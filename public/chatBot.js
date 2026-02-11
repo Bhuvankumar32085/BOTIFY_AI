@@ -1,7 +1,7 @@
 (function () {
   const currentScript = document.currentScript;
   // NOTE: Production me URL change karna mat bhulna
-  const API_URL = "http://localhost:3000/api/chat"; 
+  const API_URL = "https://botify-ai-nine.vercel.app/api/chat"; 
   const OWNER_ID = currentScript ? currentScript.getAttribute("data-owner-id") : null;
 
   if (!OWNER_ID) {
