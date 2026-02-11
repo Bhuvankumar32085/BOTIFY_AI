@@ -1,36 +1,81 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# BotifyAI
 
-## Getting Started
+BotifyAI is a multi-tenant AI chatbot platform that allows businesses to create and embed their own AI-powered customer support assistant into any website using a simple script tag.
 
-First, run the development server:
+Live URL:  
+https://botify-ai-nine.vercel.app
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Overview
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+BotifyAI is designed to help offline and online businesses extend their support system using AI.  
+Each business owner can configure their chatbot with their own business knowledge, and then embed it into their website using a single script.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The chatbot automatically responds based on the business configuration provided by the owner.
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## ✨ Features
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Multi-tenant architecture (each owner has isolated configuration)
+- AI-powered customer support
+- Script-based embed system
+- Language detection (Hindi / English responses)
+- Secure authentication using Scalekit
+- Modern UI built with Next.js + TypeScript
+- MongoDB-based configuration storage
+- CORS-enabled API for external embed usage
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🧠 How It Works
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Business owner logs in using Scalekit authentication.
+2. Owner configures:
+   - Business Name
+   - Support Email
+   - Business Knowledge
+3. The system generates a unique embed script.
+4. Owner adds the script to their website.
+5. Chatbot loads automatically and connects to the configured business logic.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 🔐 Authentication
+
+Authentication is handled using **Scalekit**.
+
+- Secure login
+- Token validation
+- Session handling
+- Middleware-based route protection
+
+Only authenticated users can:
+- Configure chatbot settings
+- Access dashboard
+- Generate embed scripts
+
+---
+
+## 🛠 Tech Stack
+
+Frontend:
+- Next.js (App Router)
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+
+Backend:
+- Next.js API Routes
+- MongoDB (Mongoose)
+
+Authentication:
+- Scalekit
+
+AI:
+- Google Gemini API
+
+Deployment:
+- Vercel
+
